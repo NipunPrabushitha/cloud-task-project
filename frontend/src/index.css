@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(230 40% 6%);
+  --color-foreground: hsl(210 20% 98%);
+  --color-card: hsl(230 40% 6%);
+  --color-card-foreground: hsl(210 20% 98%);
+  --color-popover: hsl(230 40% 6%);
+  --color-popover-foreground: hsl(210 20% 98%);
+  --color-primary: hsl(190 90% 50%);
+  --color-primary-foreground: hsl(230 40% 6%);
+  --color-secondary: hsl(230 30% 12%);
+  --color-secondary-foreground: hsl(210 20% 98%);
+  --color-muted: hsl(230 30% 12%);
+  --color-muted-foreground: hsl(215 15% 65%);
+  --color-accent: hsl(190 90% 50%);
+  --color-accent-foreground: hsl(210 20% 98%);
+  --color-destructive: hsl(0 84% 60%);
+  --color-destructive-foreground: hsl(210 20% 98%);
+  --color-border: hsl(230 30% 15%);
+  --color-input: hsl(230 30% 15%);
+  --color-ring: hsl(190 90% 50%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(190, 90%, 50%, 0.05) 0, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(270, 90%, 50%, 0.05) 0, transparent 50%);
+  }
+}
+
+.glassmorphism {
+  background: rgba(15, 20, 30, 0.4);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+}
+
+.cloud-blur {
+  filter: blur(60px);
+  opacity: 0.4;
+  animation: cloud-float 20s ease-in-out infinite alternate;
+}
+
+@keyframes cloud-float {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(5%, 5%) scale(1.1); }
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-emerald-400 to-blue-500;
+}
+
+.animate-in {
+  animation: animate-in 0.5s ease-out forwards;
+}
+
+@keyframes animate-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

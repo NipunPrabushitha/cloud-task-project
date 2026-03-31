@@ -1,0 +1,20 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: task-service
+
+  data:
+    mongodb:
+      uri: mongodb://mongodb:27017/test   # 🔥 changed from localhost to service name
+
+eureka:
+  instance:
+    prefer-ip-address: true
+
+  client:
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka/   # 🔥 changed
+    fetch-registry: true
+    register-with-eureka: true

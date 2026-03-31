@@ -1,0 +1,9 @@
+[submodule "config-server"]
+	path = config-server
+	url = https://github.com/NipunPrabushitha/workspace-config-server.git
+[submodule "eureka-server"]
+	path = eureka-server
+	url = https://github.com/NipunPrabushitha/workspace-eureka-server.git
+[submodule "api-gateway"]
+	path = api-gateway
+	url = https://github.com/NipunPrabushitha/workspace-api-gateway.git

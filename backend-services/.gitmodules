@@ -1,0 +1,6 @@
+[submodule "user-service"]
+	path = user-service
+	url = https://github.com/NipunPrabushitha/Workspace-user-service.git
+[submodule "task-service"]
+	path = task-service
+	url = https://github.com/NipunPrabushitha/Workspace-task-service.git
